@@ -1,0 +1,251 @@
+@charset "UTF-8";
+
+@import url('https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+*{
+    font-family: 'poppins', sans-serif;
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+body{
+    background: url('../img/1.jpg') no-repeat center fixed;
+    background-size: cover;
+}
+
+.container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background:  rgba(0, 0, 0, 0.404);
+}
+
+.navbar{
+    position: fixed;
+    top: 0;
+    display: flex;
+    justify-content: space-around;
+    width: 100vw;
+    height: 100px;
+    line-height: 100px;
+    background: linear-gradient( rgba(39, 39, 39, 0.6 ), transparent);
+    z-index: 100;
+}
+
+.nav-logo > p{
+    color: white;
+    font-weight: 6 00;
+    font-size: 25px;
+}
+.nav-menu > ul{
+    display: flex;
+    list-style: none;
+
+}
+.nav-menu > ul > li > .link {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    padding-bottom: 15px;
+    margin: 0 25px;
+}
+.link:hover, .active{
+    border-bottom: 2px solid white;
+}
+
+.nav-btn > .btn{
+    background: rgba(255, 255, 255, 0.7);
+    width: 120px;
+    height: 40px;
+    border-radius: 20px;
+    font-weight: 500;
+    border: none;
+    cursor: pointer;
+    transition: .3s ease;
+}
+
+#registro{
+    margin-left: 15px;
+    background-color: rgba(255, 255, 255, 0.4);
+    
+}
+.btn:hover, #registro:hover{
+    background: rgba(255, 255, 255, 0.3);
+}
+
+.men-mobi{
+    display: none;
+}
+
+/*estilizacao do formlario*/
+
+.form{
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 512px;
+    height: 420px;
+    overflow: hidden;
+    z-index: 2; 
+}
+.login-contaner1{
+    width: 500px;
+    display: flex;
+    flex-direction: column;
+    transition: .3s ease-in-out;
+    position: absolute;
+    left: 4px;
+}
+
+#form-registo{
+    width: 500px;
+    display: flex;
+    flex-direction: column;
+    transition: .3s ease-in-out;
+    position: absolute;
+    right: -520px;
+}
+
+.topo > span{
+    color: white;
+    font-size: small;
+    padding: 10px 0;
+    display: flex;
+    justify-content: center;
+
+}
+.topo > span > a{
+    color: #fff;
+    text-decoration: none;
+    font-weight: 500;
+    margin-left:5px; 
+}
+header{
+    color: #fff;
+    font-size: 30px;
+    text-align: center;
+    padding: 10px 0 30px 0;
+}
+.form-nome{
+    display: flex;
+    gap: 10px;
+}
+.nome{
+    background: rgba(255, 255, 255, 0.2);
+    color: #fff;
+    height:50px;
+    width: 100%;
+    border: none;
+    border-radius: 30px;
+    font-size: 15px;
+    padding: 0 10px 0 45px;
+    outline: none;
+    transition: .2s ease ;
+}
+.nome:hover, .nome:focus{
+    background: rgba(255, 255, 255, 0.25);
+}
+::-webkit-input-placeholder{
+    color: #fff;
+}
+.fa-regular , .fa-solid {
+    position: relative;
+    left: 17px;
+    bottom: 36px;
+    color: #fff;
+}
+.submit-bot{
+    background:rgba(255, 255, 255, 0.7);
+    border: none;
+    border-radius: 30px;
+    font-weight: 500;
+    color: black;
+    height:45px;
+    width: 100%;
+    cursor: pointer;
+    outline: none;
+    transition: .3s ease-in-out;
+}
+.submit-bot:hover{
+    background: rgba(255, 255, 255, 0.5);
+    box-shadow: 1px 5px 7px rgba(0, 0, 0, 0.2);
+}
+.lembrar{
+    display: flex;
+    justify-content: space-between;
+    color: #fff;
+    font-size: small;
+    margin-top: 10px;
+}
+.condition > label a{
+    text-decoration: none;
+    color: #fff;
+}
+.condition > label a:hover{
+    text-decoration: underline;
+}
+
+@media screen and (max-width: 786px){ 
+    .nav-btn{
+        display: none;
+    }
+    .nav-menu.responsive{
+        top: -100px;
+    }
+    .nav-menu{
+        position: absolute;
+        top: -800px;
+        display: flex;
+        justify-content: center;
+        background: rgba(255, 255, 255, 0.2);
+        width: 100%;
+        height: 90vh;
+        backdrop-filter: blur(20px);
+        transition: .3s;
+    }
+    .nav-menu ul{
+        flex-direction: column;
+        text-align: center;
+    }
+    .men-mobi{
+        display: inline-block; 
+        margin-top: 45px;
+    }
+    .men-mobi i{
+       font-size: 25px;
+       padding: 10px;
+       background: rgba(255, 255, 255, 0.2);
+       border-radius:50px;
+       cursor: pointer;
+       transition: .3s;
+    }
+    .men-mobi i:hover{
+        background: rgba(255, 255, 255, 0.015);
+    }
+} 
+
+@media screen and (max-width: 540px){
+    .container{
+        min-height: 100vh;
+    }
+    .form{
+        width: 100%;
+        height:500px;
+    }
+    .login-contaner1,
+    .contaner1{
+        width: 100%;
+        padding: 0 20px;
+    }
+    
+   .form-nome{
+        display: flex;
+        flex-direction: column;
+        gap: 0;
+    }
+}
+
+ 

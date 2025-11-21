@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="Estilos/stilo.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <script src="Script/script.js" defer></script>
+    <title>Login e Registro</title>
+</head>
+<body>
+  
+    <div class="container">
+
+            <nav class="navbar">
+                <div class="nav-logo">
+                    <p>LOGO .</p>
+                </div>
+                <div class="nav-menu" id="navmenu">
+                    <ul>
+                        <li> <a href="#" class="link">Home</a></li>
+                        <li> <a href="#" class="link">Blog</a></li>
+                        <li> <a href="#" class="link">Serviços</a></li>
+                        <li> <a href="#" class="link">Sobre</a></li>
+                    </ul>
+                </div>
+                    <div class="nav-btn">
+                        <button class="btn btn-color" id="login-btn" onclick="login()">Sign In</button>
+                        <button class="btn" id="registro-btn" onclick="registro()">Sign Up</button>
+                    </div>
+                    <div class="men-mobi">
+                        <i class="fa-solid fa-bars" onclick="fmenu()"></i>
+                    </div>
+            </nav>
+  
+
+<!-------------------------------form---------------------------->
+    <div class="form">
+
+
+        <!-------------------------------form sign up ---------------------------->
+<div class="login-contaner1" id="login">
+    <div class="topo">
+        <span>Ainda nao possui uma conta? <a href="#" onclick="registro()">Sign up</a> </span>
+        <header>Login</header>
+    </div>
+    
+         
+        <div class="form-sign">
+        <input type="email" name="email" class="nome"  placeholder="Seu nome ou Email" required>
+        <i class="fa-regular fa-user"></i>
+    </div>
+    <div class="form-sign">
+        <input type="password" name="password" class="nome" placeholder="PassWord" required>
+        <i class="fa-solid fa-lock"></i>
+    </div>   
+    <div class="form-regist">
+        <input type="submit" class="submit-bot" value="sign in">
+    </div>
+
+    
+    <div class="lembrar">
+        <div class="lembrar1">
+            <input type="checkbox" name="ilembar" id="lembar-login"> <label for="login-lembar">Relembrar-me</label>
+        </div>
+
+        <div class="condition">
+            <label> <a href="#">Esqueceste a palavra pass?</a></label>
+        </div>
+ </div>
+</div>
+
+
+<!-------------------------------form sign in ---------------------------->
+    <div class="contaner1" id="form-registo">
+        <div class="topo">
+            <span>Já possui uma conta? <a href="#" onclick="login()">Login</a> </span>
+            <header>Sign Up</header>
+        </div>
+        <div class="form-formlario">
+            <div class="form-nome">
+                <div class="form-sign">
+                    <input type="text" name="inome" class="nome" placeholder="Primeiro Nome" required>
+                    <i class="fa-regular fa-user"></i>
+                </div>
+                <div class="form-sign">
+                    <input type="text" name="sobrenome" class="nome" placeholder="Ultimo Nome" required>
+                    <i class="fa-regular fa-user" ></i>
+                </div>
+            </div>
+             
+            <div class="form-sign">
+            <input type="email" name="email" class="nome"  placeholder="Email" required>
+            <i class="fa-regular fa-envelope"></i>
+        </div>
+        <div class="form-sign">
+            <input type="password" name="password" class="nome" placeholder="PassWord" required>
+            <i class="fa-solid fa-lock"></i>
+        </div>   
+        <div class="form-regist">
+            <input type="submit" class="submit-bot" value="Registar">
+        </div>
+    </div>
+        
+        <div class="lembrar">
+            <div class="lembrar1">
+                <input type="checkbox" name="ilembar" id="lembar-sb"> <label for="lembar">Relembrar-me</label>
+            </div>
+    
+            <div class="condition">
+                <label> <a href="#">Termos & condiçoes</a></label>
+     </div>
+    </div>
+</div>
+
+</div>
+</div>
+</div>
+
+</body>
+</html>

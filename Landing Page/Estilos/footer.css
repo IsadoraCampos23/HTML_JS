@@ -1,0 +1,25 @@
+@charset "UTF-8";
+
+footer{
+    
+    background-color: #ffe8b4;
+    margin: 0px;
+}
+footer .items{
+    display: flex;
+    justify-content: space-between;
+    padding: 0px 8% 24px 8%;
+    align-items: center;
+}
+.direitos{
+    color: #1d1d1d;
+    font-weight: 500;
+}
+
+@media screen and (max-width:690px){
+    footer .items{
+        flex-direction: column;
+        gap: 20px;
+        text-align: center;
+    }
+}

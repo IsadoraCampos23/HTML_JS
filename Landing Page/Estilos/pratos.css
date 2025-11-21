@@ -1,0 +1,74 @@
+@charset "UTF-8";
+
+#menu{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    margin-top: 110px;
+
+}
+
+#dashes{
+       max-width: 100vw;
+       display: flex;
+       justify-content: center;
+       gap: 14px;    
+}
+#dish{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 18px;
+    width: 25%;
+    background-color: white;
+    padding: 11px;
+    border-radius: 20px;
+    box-shadow: 1px 1px 2px 2px rgba(0, 0, 0, 0.082);
+    position: relative;
+}
+.dish-heart{
+    background-color: #e9a209;
+    color: white;
+    position: absolute;
+    right: 0px;
+    top: 0px;
+    padding: 10px;
+    border-radius: 0px 20px 0px 40px; 
+}
+.pratos, .descricao-prato1{
+   text-align: center;
+}
+#estrela-pratos {
+    text-align: center;
+    padding: 12px;
+}
+#estrela-pratos  i{
+    color: #e9a209;
+}
+.preco-pratos{
+    display: flex;
+    justify-content: center;
+    gap: 20px;  
+}
+
+@media screen and (max-width:1170px){
+    #dashes{
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    #dish{
+        width: calc(50% - 14px) ;
+    }
+}
+
+
+    @media screen and (max-width:770px){
+        #menu{
+            margin-top: 90px;
+        }
+        #dish{
+            width: 100%;
+        }
+    }
